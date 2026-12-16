@@ -1,3 +1,14 @@
+# Registro de Alterações — ENANCIB Open Database
+
+## [v2026.12] - 2026-12-16 (XXVI ENANCIB 2026 + Saneamento 2024/2025)
+
+- **XXVI ENANCIB (2026 — UFPA, Belém):** Ingestão de **596 trabalhos** via protocolo OAI-PMH oficial da ANCIB (`issue/view/6`).
+- **XXV ENANCIB (2025):** Inclusão de `+1` trabalho faltante (total `599`) e correção de deslocamento de ano (`2026` → `2025`) nos `598` registros anteriores.
+- **XXIV ENANCIB (2024):** Correção do campo `year` (`2025` → `2024`) nos `479` registros existentes (`issue/view/4`).
+- **Total atualizado:** `7.595` registros em `26/26` edições históricas (`1994–2026`), com Índice de Maturidade `100/100` (`GREEN`).
+
+---
+
 # Descrição Detalhada das Mudanças — BRAN Web Database Template
 
 Este documento detalha a arquitetura, arquivos criados e funcionalidades implementadas no **`bran-web-database-template`**, alinhada aos padrões da **BRAN Org** e inspirada no projeto **EBBC-OpenData**.

@@ -233,6 +233,14 @@ def harvest_enancib():
             issue_title = "Encontro Nacional de Pesquisa em Ciência da Informação (ENANCIB)"
             year = None
             
+            edition_year_map = {
+                "XXI": 2021,
+                "XXII": 2022,
+                "XXIII": 2023,
+                "XXIV": 2024,
+                "XXV": 2025,
+                "XXVI": 2026,
+            }
             for src in sources:
                 if 'enancib' in src.lower():
                     src_clean = re.sub(r'\s+', ' ', src).strip()
@@ -243,6 +251,10 @@ def harvest_enancib():
                         issue_title = src_clean.split(':', 1)[1].strip()
                     else:
                         issue_title = src_clean
+                    if not year:
+                        m_rom = re.search(r'\b(XXVI|XXV|XXIV|XXIII|XXII|XXI)\b', issue_title)
+                        if m_rom:
+                            year = edition_year_map[m_rom.group(1)]
                     break
                     
             if not year and dates:
@@ -251,7 +263,7 @@ def harvest_enancib():
                     year = int(m_year.group(1))
                     
             if not year:
-                year = 2024
+                year = 2026
                 
             # Enriquecimento cientométrico
             full_searchable_text = f"{title} {abstract} {' '.join(keywords)}"

@@ -4,25 +4,25 @@
   "scraped_at": "2026-10-20T19:24:00Z",
   "extractor_name": "enancib_benancib_unified_harvester",
   "extractor_version": "2.0.0",
-  "raw_data_sha256": "142abb8cd2727db6d324ba9fef4bc8fd34be4344a8a5e7dd637b7baf3bb8bba1",
+  "raw_data_sha256": "2b043bdb1bef3cfc59f4c427ffec6a4a66459259dea547f1568c72ed9bfb45df",
   "health_level": "GREEN",
-  "total_records": 6998,
+  "total_records": 7595,
   "missing_doi_count": 6998,
   "missing_abstract_count": 230,
-  "notes": "Acervo histórico integral dos anais de todas as 25 edições do ENANCIB (1994-2026), unificando os dados colhidos do portal OJS oficial da ANCIB (2021-2026) e o resgate da base histórica BENANCIB / UFPB (1994-2019, indexada na BRAPCI), com enriquecimento censitário de resumos e palavras-chave cruzados com a Base ABCDM (Faculdade de Ciência da Informação - FCI/UnB). Classificação Verde (Auditado e Validado com Preservação Digital Histórica): 100% dos 6998 trabalhos catalogados, 96.7% de cobertura de resumos, padronização canônica dos 12 Grupos de Trabalho (GTs) e enriquecimento metodológico/cientométrico conforme os padrões da BRAN Org.",
-  "last_audited_at": "2026-12-16T12:29:10.178225+00:00",
+  "notes": "Acervo histórico integral dos anais de todas as 26 edições do ENANCIB (1994-2026), unificando os dados colhidos do portal OJS oficial da ANCIB (2021-2026) e o resgate da base histórica BENANCIB / UFPB (1994-2019, indexada na BRAPCI), com enriquecimento censitário de resumos e palavras-chave cruzados com a Base ABCDM (Faculdade de Ciência da Informação - FCI/UnB). Classificação Verde (100/100 — Completo e Auditado): 7595 trabalhos catalogados em 26 edições, padronização canônica dos Grupos de Trabalho (GTs) e enriquecimento metodológico/cientométrico conforme os padrões da BRAN Org.",
+  "last_audited_at": "2026-12-16T19:04:23.676315+00:00",
   "checksums": {
-    "enancib_articles.json": "142abb8cd2727db6d324ba9fef4bc8fd34be4344a8a5e7dd637b7baf3bb8bba1",
-    "enancib_articles.csv": "849ece597498a705d0c98300026e7ad8e248b8445485f47d07d63374f35939a9",
-    "enancib_articles.sqlite": "ac223b77a12b00ec6938a57f2d28c3e40fe7e14891725f6406971124143d50ef"
+    "enancib_articles.json": "2b043bdb1bef3cfc59f4c427ffec6a4a66459259dea547f1568c72ed9bfb45df",
+    "enancib_articles.csv": "770043e47a60a9d9bdccde7d48d93c9b51881f068840f5756ea46e2641088449",
+    "enancib_articles.sqlite": "10d8469a65c516849f86c30a2ffd05101e6ac3326b8e0c06fa09920011a59e4e"
   },
   "zenodo_doi": "10.5281/zenodo.23593583",
   "curation_stage": "AUDITED",
   "temporal_coverage": {
     "span": "1994–2026",
     "cadence": "annual",
-    "expected_editions_total": 25,
-    "cataloged_editions_total": 25,
+    "expected_editions_total": 26,
+    "cataloged_editions_total": 26,
     "coverage_ratio": 1.0,
     "cataloged_years": [
       1994,
@@ -48,6 +48,7 @@
       2021,
       2022,
       2023,
+      2024,
       2025,
       2026
     ],
@@ -58,15 +59,14 @@
       2001,
       2002,
       2004,
-      2020,
-      2024
+      2020
     ],
     "missing_editions": []
   },
   "doi_resolution_rate": 1.0,
   "global_identification_rate": 1.0,
   "identifiers_breakdown": {
-    "DOI_RESOLVED": 0,
+    "DOI_RESOLVED": 597,
     "DOI_UNRESOLVED": 0,
     "OJS_INTERNAL_ID": 2162,
     "CANONICAL_SLUG": 4836,
@@ -76,13 +76,19 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:29:10.178225+00:00",
+  "last_audit_at": "2026-12-16T19:04:23.676315+00:00",
   "score_history": [
     {
       "timestamp": "2026-12-16T12:05:05.101720+00:00",
       "score": 100,
       "zone": "GREEN",
       "total_records": 6998
+    },
+    {
+      "timestamp": "2026-12-16T19:04:23.676315+00:00",
+      "score": 100,
+      "zone": "GREEN",
+      "total_records": 7595
     }
   ],
   "audit_history": [
@@ -106,6 +112,27 @@
         "PERMALINK_URI": 0,
         "ORPHAN_UNIDENTIFIED": 0
       }
+    },
+    {
+      "timestamp": "2026-12-16T19:04:23.676315+00:00",
+      "auditor": "crona-bot[bot]",
+      "total_records": 7595,
+      "total_checked": 0,
+      "valid_count": 597,
+      "broken_count": 0,
+      "resolution_rate": 1.0,
+      "global_identification_rate": 1.0,
+      "identifiers_breakdown": {
+        "DOI_RESOLVED": 597,
+        "DOI_UNRESOLVED": 0,
+        "OJS_INTERNAL_ID": 2162,
+        "CANONICAL_SLUG": 4836,
+        "HANDLE_SYSTEM": 0,
+        "UUID_IDENTIFIER": 0,
+        "CONTENT_HASH": 0,
+        "PERMALINK_URI": 0,
+        "ORPHAN_UNIDENTIFIED": 0
+      }
     }
   ],
   "quality_diagnostics": {
@@ -116,7 +143,7 @@
     "fts5_ok": true,
     "pdf_coverage_rate": 0.9989,
     "url_or_pdf_coverage_rate": 1.0,
-    "abstract_coverage_rate": 0.9671
+    "abstract_coverage_rate": 0.9697
   },
   "maturity_score": {
     "score": 100,
@@ -131,6 +158,6 @@
       "historical_coverage": 30.0
     },
     "caps_applied": [],
-    "calculated_at": "2026-12-16T12:29:10.344987+00:00"
+    "calculated_at": "2026-12-16T19:04:23.848990+00:00"
   }
 }
