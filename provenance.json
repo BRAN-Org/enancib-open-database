@@ -4,17 +4,17 @@
   "scraped_at": "2026-10-20T19:24:00Z",
   "extractor_name": "enancib_benancib_unified_harvester",
   "extractor_version": "2.0.0",
-  "raw_data_sha256": "2b043bdb1bef3cfc59f4c427ffec6a4a66459259dea547f1568c72ed9bfb45df",
+  "raw_data_sha256": "48fe7439228648cc6e1d4f06e323705d23e85df629e2f137df91c48b77f18e3f",
   "health_level": "GREEN",
   "total_records": 7595,
   "missing_doi_count": 6998,
   "missing_abstract_count": 230,
   "notes": "Acervo histórico integral dos anais de todas as 26 edições do ENANCIB (1994-2026), unificando os dados colhidos do portal OJS oficial da ANCIB (2021-2026) e o resgate da base histórica BENANCIB / UFPB (1994-2019, indexada na BRAPCI), com enriquecimento censitário de resumos e palavras-chave cruzados com a Base ABCDM (Faculdade de Ciência da Informação - FCI/UnB). Classificação Verde (100/100 — Completo e Auditado): 7595 trabalhos catalogados em 26 edições, padronização canônica dos Grupos de Trabalho (GTs) e enriquecimento metodológico/cientométrico conforme os padrões da BRAN Org.",
-  "last_audited_at": "2026-12-16T19:04:23.676315+00:00",
+  "last_audited_at": "2026-12-16T19:05:23.800276+00:00",
   "checksums": {
-    "enancib_articles.json": "2b043bdb1bef3cfc59f4c427ffec6a4a66459259dea547f1568c72ed9bfb45df",
+    "enancib_articles.json": "48fe7439228648cc6e1d4f06e323705d23e85df629e2f137df91c48b77f18e3f",
     "enancib_articles.csv": "770043e47a60a9d9bdccde7d48d93c9b51881f068840f5756ea46e2641088449",
-    "enancib_articles.sqlite": "10d8469a65c516849f86c30a2ffd05101e6ac3326b8e0c06fa09920011a59e4e"
+    "enancib_articles.sqlite": "bf55f253e02ee1170029493a185f9376135f71776c3cd95ff21a3a394da9a7ca"
   },
   "zenodo_doi": "10.5281/zenodo.23593583",
   "curation_stage": "AUDITED",
@@ -76,7 +76,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T19:04:23.676315+00:00",
+  "last_audit_at": "2026-12-16T19:05:23.800276+00:00",
   "score_history": [
     {
       "timestamp": "2026-12-16T12:05:05.101720+00:00",
@@ -114,7 +114,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T19:04:23.676315+00:00",
+      "timestamp": "2026-12-16T19:05:23.800276+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 7595,
       "total_checked": 0,
@@ -158,6 +158,6 @@
       "historical_coverage": 30.0
     },
     "caps_applied": [],
-    "calculated_at": "2026-12-16T19:04:23.848990+00:00"
+    "calculated_at": "2026-12-16T19:05:23.905149+00:00"
   }
 }
