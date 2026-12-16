@@ -10,7 +10,7 @@
   "missing_doi_count": 6998,
   "missing_abstract_count": 230,
   "notes": "Acervo histórico integral dos anais de todas as 25 edições do ENANCIB (1994-2026), unificando os dados colhidos do portal OJS oficial da ANCIB (2021-2026) e o resgate da base histórica BENANCIB / UFPB (1994-2019, indexada na BRAPCI), com enriquecimento censitário de resumos e palavras-chave cruzados com a Base ABCDM (Faculdade de Ciência da Informação - FCI/UnB). Classificação Verde (Auditado e Validado com Preservação Digital Histórica): 100% dos 6998 trabalhos catalogados, 96.7% de cobertura de resumos, padronização canônica dos 12 Grupos de Trabalho (GTs) e enriquecimento metodológico/cientométrico conforme os padrões da BRAN Org.",
-  "last_audited_at": "2026-12-16T12:05:05.101720+00:00",
+  "last_audited_at": "2026-12-16T12:29:10.178225+00:00",
   "checksums": {
     "enancib_articles.json": "142abb8cd2727db6d324ba9fef4bc8fd34be4344a8a5e7dd637b7baf3bb8bba1",
     "enancib_articles.csv": "849ece597498a705d0c98300026e7ad8e248b8445485f47d07d63374f35939a9",
@@ -76,22 +76,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:05:05.101720+00:00",
-  "trust_score": {
-    "score": 100,
-    "raw_score": 99.8,
-    "zone": "GREEN",
-    "label": "Auditado e Completo",
-    "breakdown": {
-      "schema_compliance": 25.0,
-      "historical_coverage": 30.0,
-      "traceability": 20.0,
-      "metadata_completeness": 14.8,
-      "preservation": 10.0
-    },
-    "caps_applied": [],
-    "calculated_at": "2026-12-16T12:05:05.180942+00:00"
-  },
+  "last_audit_at": "2026-12-16T12:29:10.178225+00:00",
   "score_history": [
     {
       "timestamp": "2026-12-16T12:05:05.101720+00:00",
@@ -102,7 +87,7 @@
   ],
   "audit_history": [
     {
-      "timestamp": "2026-12-16T12:05:05.101720+00:00",
+      "timestamp": "2026-12-16T12:29:10.178225+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 6998,
       "total_checked": 0,
@@ -122,5 +107,30 @@
         "ORPHAN_UNIDENTIFIED": 0
       }
     }
-  ]
+  ],
+  "quality_diagnostics": {
+    "duplicate_ids_count": 0,
+    "empty_authors_count": 0,
+    "bad_encoding_count": 0,
+    "format_parity_ok": true,
+    "fts5_ok": true,
+    "pdf_coverage_rate": 0.9989,
+    "url_or_pdf_coverage_rate": 1.0,
+    "abstract_coverage_rate": 0.9671
+  },
+  "maturity_score": {
+    "score": 100,
+    "raw_score": 100.0,
+    "zone": "GREEN",
+    "label": "Completo e Auditado",
+    "breakdown": {
+      "schema_and_uniqueness": 25.0,
+      "format_parity_and_hashes": 10.0,
+      "traceability_and_access": 20.0,
+      "bibliographic_completeness": 15.0,
+      "historical_coverage": 30.0
+    },
+    "caps_applied": [],
+    "calculated_at": "2026-12-16T12:29:10.344987+00:00"
+  }
 }
