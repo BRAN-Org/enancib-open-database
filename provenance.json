@@ -10,7 +10,7 @@
   "missing_doi_count": 6998,
   "missing_abstract_count": 230,
   "notes": "Acervo histórico integral dos anais de todas as 26 edições do ENANCIB (1994-2026), unificando os dados colhidos do portal OJS oficial da ANCIB (2021-2026) e o resgate da base histórica BENANCIB / UFPB (1994-2019, indexada na BRAPCI), com enriquecimento censitário de resumos e palavras-chave cruzados com a Base ABCDM (Faculdade de Ciência da Informação - FCI/UnB). Classificação Verde (100/100 — Completo e Auditado): 7595 trabalhos catalogados em 26 edições, padronização canônica dos Grupos de Trabalho (GTs) e enriquecimento metodológico/cientométrico conforme os padrões da BRAN Org.",
-  "last_audited_at": "2026-12-16T19:05:23.800276+00:00",
+  "last_audited_at": "2026-12-17T07:52:23.036766+00:00",
   "checksums": {
     "enancib_articles.json": "48fe7439228648cc6e1d4f06e323705d23e85df629e2f137df91c48b77f18e3f",
     "enancib_articles.csv": "770043e47a60a9d9bdccde7d48d93c9b51881f068840f5756ea46e2641088449",
@@ -76,21 +76,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T19:05:23.800276+00:00",
-  "score_history": [
-    {
-      "timestamp": "2026-12-16T12:05:05.101720+00:00",
-      "score": 100,
-      "zone": "GREEN",
-      "total_records": 6998
-    },
-    {
-      "timestamp": "2026-12-16T19:04:23.676315+00:00",
-      "score": 100,
-      "zone": "GREEN",
-      "total_records": 7595
-    }
-  ],
+  "last_audit_at": "2026-12-17T07:52:23.036766+00:00",
   "audit_history": [
     {
       "timestamp": "2026-12-16T12:29:10.178225+00:00",
@@ -114,7 +100,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T19:05:23.800276+00:00",
+      "timestamp": "2026-12-17T07:52:23.036766+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 7595,
       "total_checked": 0,
@@ -141,23 +127,17 @@
     "bad_encoding_count": 0,
     "format_parity_ok": true,
     "fts5_ok": true,
+    "authors_coverage_rate": 1.0,
+    "abstract_coverage_rate": 0.9697,
+    "keywords_coverage_rate": 0.7568,
     "pdf_coverage_rate": 0.9989,
-    "url_or_pdf_coverage_rate": 1.0,
-    "abstract_coverage_rate": 0.9697
+    "url_or_pdf_coverage_rate": 1.0
   },
-  "maturity_score": {
-    "score": 100,
-    "raw_score": 100.0,
+  "dataset_status": {
+    "status": "COMPLETO",
+    "label": "Completo",
     "zone": "GREEN",
-    "label": "Completo e Auditado",
-    "breakdown": {
-      "schema_and_uniqueness": 25.0,
-      "format_parity_and_hashes": 10.0,
-      "traceability_and_access": 20.0,
-      "bibliographic_completeness": 15.0,
-      "historical_coverage": 30.0
-    },
-    "caps_applied": [],
-    "calculated_at": "2026-12-16T19:05:23.905149+00:00"
+    "integrity_ok": true,
+    "calculated_at": "2026-12-17T07:52:23.137954+00:00"
   }
 }

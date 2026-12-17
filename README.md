@@ -1,7 +1,7 @@
 # ENANCIB Open Database
 
 <p align="left">
-  <a href="https://doi.org/10.5281/zenodo.23593583"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23593583.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-100/100%20%E2%80%A2%20Completo%20e%20Auditado-brightgreen" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-7595-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.23593583"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23593583.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Status-Completo-brightgreen" alt="Status"></a> <img src="https://img.shields.io/badge/Registros-7595-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
 </p>
 
 Base de dados aberta com os 7.595 trabalhos apresentados nas 26 edições do Encontro Nacional de Pesquisa e Pós-Graduação em Ciência da Informação (ENANCIB, 1994–2026), unificando o portal oficial da ANCIB, a base histórica BENANCIB/BRAPCI e a Base ABCDM (FCI/UnB).
@@ -15,7 +15,8 @@ Base de dados aberta com os 7.595 trabalhos apresentados nas 26 edições do Enc
 | **Fonte primária** | Portal OJS ANCIB (2021–2026), BENANCIB/BRAPCI (1994–2019) e Base ABCDM/UnB |
 | **Cobertura** | `1994–2026` — `26/26` edições/anos |
 | **Registros** | `7595` artigos (`99.9%` com PDF/arquivo, `97.0%` com resumo) |
-| **Maturidade** | 🟢 **`100/100` — Completo e Auditado** |
+| **Status** | 🟢 **Completo** (`CI: OK`, 0 duplicados, SHA-256 verificado) |
+| **Completude** | Autores `100.0%` · Resumos `97.0%` · Keywords `75.7%` · PDF `99.9%` |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
 | **Preservação** | Hash SHA-256 em [`provenance.json`](provenance.json) · Zenodo: [`10.5281/zenodo.23593583`](https://doi.org/10.5281/zenodo.23593583) |
 
